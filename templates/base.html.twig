@@ -19,6 +19,8 @@
         {% endif %}
     </head>
     <body>
-        {% block body %}{% endblock %}
+        {% block body %}    
+        <p>{{ user.name }} added this comment on {{ comment.publishedAt|date }}</p>
+        {% endblock %}
     </body>
 </html>
