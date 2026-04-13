@@ -1,0 +1,12 @@
+<a href="{{ path('blog_index') }}">Homepage</a>
+
+{# ... #}
+
+{% for post in blog_posts %}
+    <h1>
+        <a href="{{ path('blog_post', {slug: post.slug}) }}">{{ post.title }}</a>
+    </h1>
+
+    <p>{{ post.excerpt }}</p>
+{% endfor %}
+
